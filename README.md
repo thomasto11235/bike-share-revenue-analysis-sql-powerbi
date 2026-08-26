@@ -1,40 +1,90 @@
-# Toman-Bike-Shop-Analysis
-A beginner's data analysis project using SQL Server and Power BI
+# Toman Bike Shop Analysis
+A beginner's data analysis project using SQL Server and Power BI.
 
-**Description**
+---
 
-_SQL_ was used for data cleaning and calculation of main KPIs that directly influence business decision making process:
+## Overview
+This project explores the business performance of Toman Bike Shop
+through data cleaning, KPI calculation, and interactive visualization.
+
+---
+
+## Tools Used
+
+### SQL Server
+Used for data cleaning and calculation of key business KPIs:
 - Ridership
-- Profit
 - Revenue
-- Monthly Difference in Revenue
+- Profit
 - Net Profit Margin
+- Monthly Difference in Revenue
 - 3-Day Moving Average
 
-_Power BI_ was used for data visualization to better explain business insights from data to stakeholders:
-- Does the increase in price from one year to another affects ridership and financial performance?
-- Is there a correlation between environmental factors and monthly ridership ?
-- Revenue usually drops in what month and why ?
-- What month saw the highest ridership and why ?
+### Power BI
+Used for data visualization to communicate business insights
+to stakeholders. Key questions explored:
+- Does the year-over-year price increase affect ridership
+  and financial performance?
+- Is there a correlation between environmental factors
+  and monthly ridership?
+- In which months does revenue typically drop and why?
+- Which month saw the highest ridership and why?
 
-**Key Insights**
+---
 
-1. Despite the 25% increase year-over-year in price, ridership still maintained substantial growth of 64%
-Therefore, it is quite safe to say that if we increase the price to about 10 - 15%, it should not affect ridership (price elasticity of + 2.56),
+## Key Insights
 
-2. A correlation between ridership and environmental factors was examined. Most riders were found on months that have low to medium humidity.
-Interestingly, there were still a considerable amount of riders that accept higher rate of humidity as long as windspeed is ideal.
+### 1. Price Elasticity
+Despite a **25% year-over-year price increase**, ridership still
+maintained substantial growth of **64%**.
 
-3. Revenue have grown steadily and reached its peak in April 2021 and March 20222. However, months between October and December of both years have witnessed drops in revenue, this is perhaps because of the environmental factors that I have mentioned above.
+This suggests that a moderate price increase of **10–15%** should
+not significantly affect ridership, as indicated by a price
+elasticity of **+2.56**.
 
-**Recommendations**
+### 2. Environmental Factors and Ridership
+A correlation between ridership and environmental conditions was
+examined. Key findings:
+- Most riders were recorded during months with **low to medium humidity**
+- A considerable number of riders still rode during higher humidity
+  months, provided that **windspeed remained at an ideal level**
 
-1. **Market Analysis:** Further market analysis should be conducted to understand customers needs as well as their satisfaction, potential competitive changes
-and overall economic environment. This can serve as a guide to determine the price later on.
+### 3. Revenue Trends
+Revenue grew steadily and reached its peak in:
+- **April 2021**
+- **March 2022**
 
-2. **Change in strategy:** Evaluate main and alternative strategies to tackle revenue drops in later months of the year and find out ways on how to attract customers in earlier months of the year where the weather is ideal and make sure to properly advised customers who want to use our service in months.
-with bad weather.
+However, revenue dropped consistently during **October to December**
+in both years, likely due to unfavorable environmental conditions
+mentioned above.
 
-**Acknowledgement**
-The dataset used in this project as well as guidance was provied by AbsentData on Youtube
+> Note: "March 20222" in the original appears to be a typo
+> and has been corrected to March 2022.
 
+---
+
+## Recommendations
+
+### 1. Market Analysis
+Conduct further market research to better understand:
+- Customer needs and satisfaction levels
+- Potential competitive landscape changes
+- Overall economic environment
+
+This analysis can serve as a foundation for making informed
+pricing decisions going forward.
+
+### 2. Revenue Strategy
+Develop strategies to address seasonal revenue drops by:
+- Finding ways to attract customers during **favorable weather months**
+  earlier in the year
+- Evaluating alternative approaches to **retain ridership** during
+  later months with poor weather conditions
+- Properly advising customers on service usage during
+  **adverse weather periods**
+
+---
+
+## Acknowledgement
+The dataset and guidance used in this project were provided by
+**AbsentData** on YouTube.
