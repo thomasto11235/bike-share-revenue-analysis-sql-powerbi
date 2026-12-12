@@ -1,0 +1,5 @@
+# Recognize SQL scripts as T-SQL (SQL Server) in GitHub language stats
+*.sql linguist-language=TSQL linguist-detectable=true
+
+# Exclude raw CSV data from repository language statistics
+Dataset/*.csv linguist-vendored
